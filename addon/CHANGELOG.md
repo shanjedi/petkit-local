@@ -1,5 +1,8 @@
 # Changelog
 
+##2.1.2
+Merging [commit 9a86e2a](https://github.com/alexmorbo/petkit-local/commit/9a86e2ac93ee930ce58ddc75b0d8dfae06bc6dd6) from the alexmorbo repository. This adds “Deep Clean” to the W7H fountain. 
+
 ## 2.1.1
 
 "Unreleased" changes below are actually released. As they are from alexmorbo's repository - which I have not significantly changed - I am leaving that section in this document, and simply adding a 2.1.1 section. 
